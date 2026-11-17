@@ -27,7 +27,9 @@ class AdminHeader {
 		$returnvalue[] = \ElggMenuItem::factory([
 			'name' => 'configure_utilities:group_fields',
 			'text' => elgg_echo('admin:configure_utilities:group_fields'),
-			'href' => 'admin/configure_utilities/group_fields',
+			'href' => elgg_generate_url('admin', [
+				'segments' => 'configure_utilities/group_fields',
+			]),
 			'parent_name' => 'utilities',
 		]);
 		
