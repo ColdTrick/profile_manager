@@ -19,9 +19,12 @@ $list = elgg_list_entities([
 ]);
 
 $menu = elgg_view('output/url', [
-	'text' => elgg_echo('add'),
 	'icon' => 'plus',
-	'href' => 'ajax/form/profile_manager/fields/profile',
+	'text' => elgg_echo('add'),
+	'href' => elgg_generate_url('ajax', [
+		'type' => 'form',
+		'segments' => 'profile_manager/fields/profile',
+	]),
 	'class' => 'elgg-lightbox',
 ]);
 		

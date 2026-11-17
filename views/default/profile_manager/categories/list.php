@@ -45,9 +45,12 @@ if (empty($categories)) {
 $body = elgg_format_element('div', ['id' => 'custom_fields_category_list_custom'], $list);
 
 $menu = elgg_view('output/url', [
-	'text' => elgg_echo('add'),
 	'icon' => 'plus',
-	'href' => 'ajax/form/profile_manager/categories/add',
+	'text' => elgg_echo('add'),
+	'href' => elgg_generate_url('ajax', [
+		'type' => 'form',
+		'segments' => 'profile_manager/categories/add',
+	]),
 	'class' => 'elgg-lightbox',
 ]);
 
