@@ -1,6 +1,10 @@
 Version history
 ===============
 
+23.0.2 (2026-12-03):
+
+- several small chores/fixes
+
 23.0.1 (2026-11-12):
 
 - fixed: multiselect required message is shown on browser validation
